@@ -1,0 +1,17 @@
+# Compatibility input for the historical pip recipes. Release installs use uv.lock.
+alembic==1.20.1
+fastapi==0.168.1
+numpy==2.5.5
+opencv-python-headless==4.14.0.94
+pandas==2.3.3
+Pillow==13.0.0
+psycopg[binary]==3.3.10
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-multipart==0.0.34
+scikit-learn==1.7.2
+scipy==1.18.1
+skops==0.16.0
+SQLAlchemy==2.1.10
+tldextract==5.4.0
+uvicorn==0.57.0

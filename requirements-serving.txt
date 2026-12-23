@@ -1,0 +1,7 @@
+# Compatibility input. Use uv sync --locked --group full for the reproducible serving environment.
+-r requirements.txt
+xgboost-cpu==3.1.3; platform_system == "Linux"
+xgboost==3.1.3; platform_system != "Linux"
+torch==2.13.0
+transformers==5.25.0
+safetensors==0.8.0

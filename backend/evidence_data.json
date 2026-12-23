@@ -1,0 +1,68 @@
+[
+  {
+    "title": "Anatomy of an Electromagnetic Wave — NASA Science",
+    "url": "https://science.nasa.gov/ems/02_anatomy/",
+    "published_at": "2010",
+    "excerpt": "Sound waves cannot travel in the vacuum of space because there is no medium to transmit these mechanical waves.",
+    "topic": "sound waves travel propagate through vacuum empty space medium mechanical wave",
+    "supported_patterns": [
+      "sound(?: waves)? (?:(?:can ?not|does not|do not|can't|doesn't|don't) (?:travel|propagate) (?:through|in)|(?:is|are) unable to (?:travel|propagate) (?:through|in)) (?:a vacuum|(?:the )?vacuum of space|empty space)"
+    ],
+    "contradicted_patterns": [
+      "sound(?: waves)? (?:(?:can )?(?:travel|propagate)|travels|propagates) (?:through|in) (?:a vacuum|(?:the )?vacuum of space|empty space)"
+    ]
+  },
+  {
+    "title": "Apollo 11 — NASA Space Science Data Coordinated Archive",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo11info.html",
+    "published_at": null,
+    "excerpt": "Landed on Moon: 20 July 1969 UT 20:17:40 (04:17:40 p.m. EDT)",
+    "topic": "apollo 11 lunar moon mission landing eagle july 20 1969",
+    "supported_patterns": [
+      "apollo 11 landed on (?:the )?moon (?:in 1969|on (?:july 20[,]? 1969|20 july 1969))"
+    ],
+    "contradicted_patterns": [
+      "apollo 11 (?:never landed|did not land|didn't land) on (?:the )?moon",
+      "apollo 11 landed on (?:the )?moon in (?!1969)[12][0-9]{3}"
+    ]
+  },
+  {
+    "title": "Special Publication 330, Section 2: The International System of Units — NIST",
+    "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2",
+    "published_at": "2019-08-21",
+    "excerpt": "This definition implies the exact relation c = 299 792 458 m s⁻¹.",
+    "topic": "speed light vacuum empty space meters metres per second 299792458 m/s exact value c",
+    "supported_patterns": [
+      "(?:the )?speed of light (?:in (?:a |the )?vacuum|in empty space) (?:is|equals) (?:exactly )?299[ ,]?792[ ,]?458 ?(?:m/s|m s-1|met(?:er|re)s per second)"
+    ],
+    "contradicted_patterns": [
+      "(?:the )?speed of light (?:in (?:a |the )?vacuum|in empty space) (?:is|equals) (?:exactly )?(?!299[ ,]?792[ ,]?458 ?(?:m/s|m s-1|met(?:er|re)s per second)$)[0-9]+(?:[ ,][0-9]{3})* ?(?:m/s|m s-1|met(?:er|re)s per second)"
+    ]
+  },
+  {
+    "title": "Keep antibiotics working – limit their use this flu season — WHO",
+    "url": "https://www.who.int/europe/news/item/05-02-2019-keep-antibiotics-working-limit-their-use-this-flu-season",
+    "published_at": "2019-02-05",
+    "excerpt": "Antibiotics cannot cure infections caused by viruses.",
+    "topic": "antibiotics antiviral treat cure viruses viral infections influenza flu",
+    "supported_patterns": [
+      "antibiotics (?:(?:can ?not|do not|don't|can't) (?:treat|cure)|are ineffective against) (?:viruses|viral infections|(?:the )?flu|influenza)"
+    ],
+    "contradicted_patterns": [
+      "antibiotics (?:can )?(?:treat|cure) (?:viruses|viral infections|(?:the )?flu|influenza)"
+    ]
+  },
+  {
+    "title": "Only scammers tell you to buy a gift card to pay them — FTC Consumer Advice",
+    "url": "https://consumer.ftc.gov/consumer-alerts/2024/10/only-scammers-tell-you-buy-gift-card-pay-them",
+    "published_at": "2024-10",
+    "excerpt": "No real business or government agency will ever tell you to buy a gift card to pay them.",
+    "topic": "gift cards payments fine bills scammers government agency asks buy",
+    "supported_patterns": [
+      "(?:a )?government agenc(?:y|ies) (?:will not|won't|never) (?:ask|tell) (?:you|people) to (?:pay (?:a fine|a bill|them) with (?:a gift card|gift cards)|buy a gift card to pay them)"
+    ],
+    "contradicted_patterns": [
+      "(?:a )?government agenc(?:y|ies) (?:will |can )?(?:asks?|tells?) (?:you|people) to (?:pay (?:a fine|a bill|them) with (?:a gift card|gift cards)|buy a gift card to pay them)"
+    ]
+  }
+]

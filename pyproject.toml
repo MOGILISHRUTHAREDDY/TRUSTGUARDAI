@@ -1,0 +1,67 @@
+[project]
+name = "truthlens"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "alembic==1.20.1",
+    "fastapi==0.168.1",
+    "numpy==2.5.5",
+    "opencv-python-headless==4.14.0.94",
+    "pandas==2.3.3",
+    "Pillow==13.0.0",
+    "psycopg[binary]==3.3.10",
+    "pydantic==2.14.4",
+    "pydantic-settings==2.16.4",
+    "python-multipart==0.0.34",
+    "scikit-learn==1.7.2",
+    "scipy==1.18.1",
+    "skops==0.16.0",
+    "SQLAlchemy==2.1.10",
+    "tldextract==5.4.0",
+    "uvicorn==0.57.0",
+]
+
+[dependency-groups]
+dev = ["httpx==0.29.0", "mypy==2.5.0", "pytest==9.2.0", "ruff==0.17.7"]
+boosting = [
+    "xgboost-cpu==3.1.3; sys_platform == 'linux'",
+    "xgboost==3.1.3; sys_platform == 'darwin'",
+]
+full = [
+    { include-group = "boosting" },
+    "torch==2.13.0",
+    "transformers==5.25.0",
+    "safetensors==0.8.0",
+]
+training = [{ include-group = "boosting" }, "mlflow-skinny==3.18.1"]
+
+[tool.uv]
+package = false
+required-version = "==0.14.0"
+environments = [
+    "sys_platform == 'darwin' and platform_machine == 'arm64'",
+    "sys_platform == 'linux' and (platform_machine == 'x86_64' or platform_machine == 'aarch64')",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu", marker = "sys_platform == 'linux'" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.mypy]
+explicit_package_bases = true
+ignore_missing_imports = true
