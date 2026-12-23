@@ -68,7 +68,8 @@ jobs:
           mkdir -p artifacts
           docker compose up -d --wait
           curl --fail --retry 8 --retry-connrefused http://127.0.0.1:8080/api/v1/health
-          curl --fail http://127.0.0.1:8080/models | rg -q '<title>TruthLens'
+          curl --fail --output model-page.html http://127.0.0.1:8080/models
+          grep -Fq '<title>TruthLens AI</title>' model-page.html
           curl --fail -H 'Content-Type: application/json' \
             --data '{"text":"Apollo 11 landed on the Moon in 1969."}' \
             http://127.0.0.1:8080/api/v1/analyze/claim | jq -e '.fact.state == "supported"'
